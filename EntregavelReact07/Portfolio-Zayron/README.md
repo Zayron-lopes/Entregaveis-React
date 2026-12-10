@@ -1,16 +1,20 @@
-# 💻 Meu Portfólio — React
+# 💻 Meu Portfólio — Zayron Lopes
 
-Portfólio pessoal desenvolvido com React e Vite para apresentar minha trajetória na área de tecnologia, meus conhecimentos, projetos e formação acadêmica.
+## 🌐 Acesse o projeto
 
-O projeto foi desenvolvido com foco em organização de componentes, reutilização de código, responsividade e boas práticas de desenvolvimento front-end.
+**[Visualizar meu portfólio online](https://portfolio-zayron.vercel.app/)**
+
+Portfólio pessoal desenvolvido com React para apresentar minha trajetória na área de tecnologia, meus conhecimentos, projetos, formação acadêmica e experiências de aprendizagem.
+
+O projeto foi desenvolvido com foco em organização de componentes, reutilização de código, responsividade e boas práticas de desenvolvimento Front-End.
 
 ## 🚀 Tecnologias utilizadas
 
 - **React** — construção da interface.
-- **JavaScript** — lógica e manipulação de dados.
-- **Vite** — ambiente de desenvolvimento e build.
+- **JavaScript** — lógica e funcionalidades.
+- **Vite** — ambiente de desenvolvimento e compilação.
 - **Tailwind CSS** — estilização e responsividade.
-- **React Router** — navegação entre páginas.
+- **React Router DOM** — navegação entre páginas.
 - **Context API** — gerenciamento do tema da aplicação.
 - **GitHub API** — integração para exibição de repositórios.
 
@@ -18,53 +22,42 @@ O projeto foi desenvolvido com foco em organização de componentes, reutilizaç
 
 - Apresentação pessoal.
 - Seção Sobre Mim.
-- Exibição de tecnologias e níveis de conhecimento.
-- Galeria de projetos desenvolvidos.
+- Exibição de tecnologias e conhecimentos.
+- Galeria de projetos.
 - Integração com a API do GitHub.
-- Página de formação acadêmica e cursos.
+- Formação acadêmica e cursos.
 - Exibição de certificados.
 - Links para GitHub, LinkedIn e e-mail.
 - Alternância entre tema claro e escuro.
 - Layout responsivo para computadores, tablets e celulares.
-- Componentes reutilizáveis.
+- Navegação entre páginas com React Router.
+
+## 📸 Capturas de tela
+
+Adicione nesta seção imagens reais do projeto.
+
+### Versão para computador
+
+![Portfólio - Desktop](./screenshots/portfolio-desktop.png)
+
+### Versão para celular
+
+![Portfólio - Mobile](./screenshots/portfolio-mobile.png)
 
 ## 📂 Estrutura do projeto
 
 ```text
 Portfolio-Zayron/
-│
 ├── public/
-│   ├── foto-perfil.JPG
-│   └── curriculo.pdf
-│
 ├── src/
 │   ├── components/
-│   │   ├── Header.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Sobre.jsx
-│   │   ├── Tecnologias.jsx
-│   │   ├── Formacao.jsx
-│   │   ├── Contato.jsx
-│   │   ├── Certificados.jsx
-│   │   ├── Card.jsx
-│   │   └── Button.jsx
-│   │
 │   ├── contexts/
-│   │   └── ThemeContext.jsx
-│   │
 │   ├── pages/
-│   │   ├── Home.jsx
-│   │   ├── Projetos.jsx
-│   │   └── FormacaoContato.jsx
-│   │
 │   ├── services/
-│   │   └── api.js
-│   │
 │   ├── data.js
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── styles.css
-│
 ├── index.html
 ├── package.json
 ├── tailwind.config.js
@@ -74,16 +67,22 @@ Portfolio-Zayron/
 
 ## ⚙️ Como executar o projeto
 
+### Pré-requisitos
+
+- Node.js instalado.
+- npm instalado.
+- Git instalado.
+
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/Zayron-lopes/Entregaveis-React.git
 ```
 
 ### 2. Entre na pasta do projeto
 
 ```bash
-cd Portfolio-Zayron
+cd Entregaveis-React/EntregavelReact07/Portfolio-Zayron
 ```
 
 ### 3. Instale as dependências
@@ -92,21 +91,21 @@ cd Portfolio-Zayron
 npm install
 ```
 
-### 4. Execute o servidor de desenvolvimento
+### 4. Execute o projeto
 
 ```bash
 npm run dev
 ```
 
-O Vite disponibilizará o endereço local, normalmente:
+O Vite disponibilizará um endereço local, normalmente:
 
 ```text
 http://localhost:5173
 ```
 
-## 🏗️ Gerar versão de produção
+## 🏗️ Build de produção
 
-Para gerar a versão otimizada do projeto:
+Para gerar a versão otimizada:
 
 ```bash
 npm run build
@@ -120,31 +119,27 @@ Para visualizar a versão de produção localmente:
 npm run preview
 ```
 
-## 🎨 Personalização
+## ☁️ Deploy
 
-As principais informações do portfólio estão organizadas em:
+O projeto está publicado na **Vercel**.
 
-- `src/data.js` — nome, apresentação, projetos, tecnologias, certificados e contatos.
-- `src/styles.css` — estilos, cores, responsividade e modo escuro.
-- `src/contexts/ThemeContext.jsx` — gerenciamento da alternância de temas.
+🔗 **Link de acesso:** https://portfolio-zayron.vercel.app/
 
-## 🌐 Publicação
+## 📚 Aprendizados e desafios
 
-O projeto pode ser publicado em plataformas como:
+Durante o desenvolvimento deste projeto, pude aprofundar meus conhecimentos em React, componentização, organização de arquivos, navegação entre páginas e integração com APIs.
 
-- Vercel
-- Netlify
+Também pratiquei a criação de interfaces responsivas, a utilização do Tailwind CSS e o processo de publicação de uma aplicação na internet.
 
-Após a publicação, adicione o endereço do portfólio nesta seção.
-
-**Link do portfólio:** A adicionar.
+Um dos principais aprendizados foi compreender a importância de documentar um projeto. Um README organizado facilita a instalação, o entendimento e a avaliação do código, além de permitir que recrutadores e outros desenvolvedores conheçam melhor o trabalho realizado.
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Zayron Lopes**.
+**Zayron Lopes**
 
 - GitHub: [Zayron-lopes](https://github.com/Zayron-lopes)
+- Portfólio: [portfolio-zayron.vercel.app](https://portfolio-zayron.vercel.app/)
 
 ---
 
-Projeto desenvolvido como parte da minha evolução nos estudos de programação e desenvolvimento web.
+Projeto desenvolvido como parte da minha evolução nos estudos de programação e desenvolvimento Front-End.
