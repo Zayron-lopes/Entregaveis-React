@@ -1,0 +1,123 @@
+:root {
+  --bg: #ffffff;
+  --bg-alt: #f6f7f9;
+  --text: #16181d;
+  --muted: #5f6673;
+  --border: #e4e7ec;
+  --accent: #4f46e5;
+  --accent-soft: #eef0ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --bg-alt: #151820;
+    --text: #eceef3;
+    --muted: #9aa1ae;
+    --border: #262b36;
+    --accent: #8b87ff;
+    --accent-soft: #1d2033;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+.container { width: min(1080px, 92%); margin: 0 auto; }
+
+.header {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.header__inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+.logo { font-weight: 700; letter-spacing: -0.02em; }
+.nav { display: flex; gap: 1.5rem; font-size: .95rem; color: var(--muted); }
+.nav a:hover { color: var(--accent); }
+
+.hero { padding: 7rem 0 6rem; }
+.eyebrow { color: var(--accent); font-weight: 600; margin-bottom: .5rem; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); letter-spacing: -0.04em; line-height: 1.05; }
+.hero__titulo { font-size: clamp(1.2rem, 3vw, 1.6rem); font-weight: 500; color: var(--muted); margin: .75rem 0 1.5rem; }
+.hero__resumo { max-width: 560px; color: var(--muted); font-size: 1.1rem; }
+.hero__acoes { display: flex; gap: .75rem; margin-top: 2rem; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block; padding: .75rem 1.4rem; border-radius: 10px;
+  border: 1px solid var(--border); font-weight: 600; transition: .2s;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn--primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn--primary:hover { color: #fff; opacity: .9; }
+
+.section { padding: 5rem 0; }
+.section--alt { background: var(--bg-alt); }
+.section__title { font-size: 1.8rem; letter-spacing: -0.03em; margin-bottom: 2rem; }
+
+.sobre { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: start; }
+.sobre p { color: var(--muted); margin-bottom: 1rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip {
+  background: var(--accent-soft); color: var(--accent);
+  padding: .3rem .8rem; border-radius: 999px; font-size: .85rem; font-weight: 600;
+}
+.chips--small { margin: 1rem 0; }
+.chips--small .chip { font-size: .75rem; padding: .2rem .65rem; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+.card {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 14px;
+  padding: 1.5rem; transition: transform .2s, border-color .2s;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.card__top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .5rem; }
+.card h3 { font-size: 1.2rem; }
+.card p { color: var(--muted); font-size: .95rem; }
+.badge {
+  font-size: .7rem; font-weight: 700; padding: .2rem .6rem; border-radius: 999px;
+  background: #fff4d6; color: #8a5a00; white-space: nowrap;
+}
+.card__links { display: flex; gap: 1.2rem; font-weight: 600; font-size: .9rem; color: var(--accent); }
+
+.certs { display: grid; gap: .75rem; }
+.cert {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: 1.1rem 1.4rem; border: 1px solid var(--border); border-radius: 12px;
+}
+.cert strong { display: block; }
+.cert span { color: var(--muted); font-size: .9rem; }
+.cert a { color: var(--accent); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+
+.contato { text-align: center; }
+.contato p { color: var(--muted); margin-bottom: 1.5rem; }
+.contato__links { margin-top: 1.5rem; display: flex; gap: 1.5rem; justify-content: center; color: var(--muted); }
+.contato__links a:hover { color: var(--accent); }
+
+.footer { text-align: center; padding: 2rem 0; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--border); }
+
+@media (max-width: 720px) {
+  .nav { gap: .9rem; font-size: .85rem; }
+  .sobre { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero { padding: 4rem 0; }
+}
+
+/* ===== Tema 3: Grafite (escuro, cinzas suaves) ===== */
+:root {
+  --bg: #121314; --bg-alt: #17191a; --text: #e8e8e6; --muted: #8e918f;
+  --border: #2a2c2d; --accent: #d0d0cb; --accent-soft: #232526;
+}
+.header { background: color-mix(in srgb, #121314 85%, transparent); }
+.eyebrow { color: var(--muted); }
+.btn--primary { background: #e8e8e6; border-color: #e8e8e6; color: #121314; }
+.btn--primary:hover { color: #121314; opacity: .85; }
+.btn:hover { border-color: #e8e8e6; color: #e8e8e6; }
+.card { background: #1c1e1f; }
+.card:hover { border-color: #55585a; }
+.badge { background: #2f3233; color: #d0d0cb; }
+.chip { font-weight: 500; }
